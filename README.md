@@ -23,6 +23,7 @@ Python (pandas, NumPy, matplotlib) · VSCode · Excel · SQL · Git
 | [Urban CO₂ pollution events](https://github.com/cyamanlar/bao-co2-excess-distributions) | Distribution fitting of CO₂ excess on polluted days at the Boulder Atmospheric Observatory: Normal, Lognormal, Gamma, Weibull & Gumbel fits, Q-Q/P-P plots, χ² & K-S tests, AIC/BIC, tail risk & seasonality |
 | [Synoptic Map Drawing Trainer](https://github.com/cyamanlar/synoptic-map-drawing-trainer) | Browser & Python app to practise isobar, contour & isotherm analysis with scoring and printable answer keys – [try it](https://cyamanlar.github.io/synoptic-map-drawing-trainer/web/) |
 | [Chaos theory & noise](https://github.com/cyamanlar/chaos-theory) | Lorenz system & butterfly effect, Lyapunov exponent & predictability horizon, fractals & Hurst exponent, harmonic (Fourier) noise reduction, links to ensemble forecasting & ML weather models – [▶ play Lorenz's desk](https://cyamanlar.github.io/chaos-theory/) |
+| [Rain vs temperature in İzmir](https://github.com/cyamanlar/izmir-precipitation-temperature-regression) | Simple linear regression on NOAA GHCN-Monthly station data: Pearson r & t-test, least squares, t-tests of a and b, ANOVA, confidence & prediction bands, April 1991–2020 case study – [▶ try the regression workbench](https://cyamanlar.github.io/izmir-precipitation-temperature-regression/) |
 
 ## 🗣️ Languages
 Turkish (native) · English (fluent) · German (A2)
