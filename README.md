@@ -1,6 +1,6 @@
 # Hi, I'm Cansu 👋
 
-**Data Analyst focused on climate & sustainability data**
+**Climate Data ML Analyst focused on climate & sustainability data**
 Based in Istanbul
 
 ## 🌱 What I work on
