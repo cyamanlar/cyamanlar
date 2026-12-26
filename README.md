@@ -4,7 +4,7 @@
 Based in Istanbul
 
 ## 🌱 What I work on
-- Analysing atmospheric and climate time series (CO₂, flood-risk, temperature)
+- Analysing atmospheric and climate time series (CO₂, water, flood-risk, temperature, global warming, air quality)
 - Turning environmental data into clear, decision-ready insights
 - Sustainability reporting & data-driven ESG analysis
 
